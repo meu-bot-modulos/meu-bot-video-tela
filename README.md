@@ -11,7 +11,7 @@ Módulo `video-tela`, página **Estúdio de tela** em `127.0.0.1:8867`. Antes mo
 ## Instalar colando o link
 
 1. No meu-bot, abra **Módulos › Meus módulos › Importar pelo link**.
-2. Cole `https://github.com/diegofornalha/meu-bot-video-tela`.
+2. Cole `https://github.com/meu-bot-modulos/meu-bot-video-tela`.
 3. Confira a prévia (nome, descrição, requisitos, porta 8867, versão e commit) e clique em **Instalar**.
 4. Abra o **Estúdio de tela**: os passo a passo dos lançamentos aparecem sozinhos; para outro, descreva o que mostrar.
 
@@ -26,7 +26,7 @@ Requisitos: macOS, o app gravado (meu-bot-staging) aberto com o Controle remoto 
 ## Rodar pelo terminal
 
 ```sh
-git clone https://github.com/diegofornalha/meu-bot-video-tela
+git clone https://github.com/meu-bot-modulos/meu-bot-video-tela
 cd meu-bot-video-tela
 sh modulo-tela/instalar.sh          # sobe o Estúdio em http://127.0.0.1:8867
 sh modulo-tela/testar.sh            # termina em teste=ok

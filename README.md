@@ -1,5 +1,7 @@
 # meu-bot-video-tela
 
+[![MBP 1](https://img.shields.io/badge/MBP-1-2f6feb)](https://github.com/meu-bot-modulos/meu-bot-protocol)
+
 O **Vídeo de tela** do [meu-bot](https://github.com/diegofornalha/meu-bot): o passo a passo de cada novidade do meu-bot,
 gravado nas telas do próprio app. A cada lançamento de staging o agente escreve o roteiro, grava o app pelo controle
 remoto, a revisão aponta dado pessoal e o [OpenScreen](https://github.com/getopenscreen/openscreen) entrega o vídeo com
